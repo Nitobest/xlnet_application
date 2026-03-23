@@ -1,0 +1,3 @@
+venv/
+xlnet-qa-finetuned/model.safetensors
+__pycache__/
